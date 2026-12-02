@@ -489,9 +489,16 @@ body.large main.wrap { max-width: 1100px; }
 .etape h3 { font-size: 22px; margin: 0 0 8px; }
 .etape p { margin: 0; }
 .plus { margin-top: 18px; font-weight: 600; }
-.blog-accueil .carte-article h3 { font-size: 23px; margin: 0 0 8px; }
 @media (max-width: 900px) {
   .grille-etapes { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
   .suite-accueil .titre-section, .suite-accueil .surtitre, .suite-accueil .plus { text-align: center; margin-left: auto; margin-right: auto; }
 }
-.etape, .suite-accueil .prive { background: rgba(255, 255, 255, .84); }
+.etape { background: rgba(255, 255, 255, .84); }
+@media (max-width: 700px) {
+  .etape { display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; align-items: center; text-align: left; padding: 16px; }
+  .etape .ecran { width: 96px; border-radius: 16px; border-width: 3px; margin: 0; grid-row: span 2; }
+  .etape h3 { font-size: 19px; margin-bottom: 4px; align-self: end; }
+  .etape p { align-self: start; }
+  .etape p { font-size: 16px; line-height: 1.4; }
+  .grille-etapes { gap: 12px; }
+}

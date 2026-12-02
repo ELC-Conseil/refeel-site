@@ -51,35 +51,7 @@ classe: accueil
 <p class="plus"><a href="/app/">Voir l’app en détail →</a></p>
 </section>
 
-<section class="card prive">
-<img class="ecran" src="/img/ecrans/fr/15-confidentialite-grand.webp" alt="L’écran Confidentialité de Refeel : le journal, les photos et les découvertes restent sur l’iPhone, personne ne lit tes notes" width="320" height="695" loading="lazy">
-<div>
-<p class="surtitre">Confidentialité</p>
-<h2>Ton jardin secret reste privé</h2>
-<p>Ton journal reste sur ton iPhone. Personne ne lit tes notes : ce que tu écris n’appartient qu’à toi. Tes découvertes sont calculées sur ton appareil, sans intelligence artificielle.</p>
-<ul><li>Pas de compte à créer, pas de publicité</li><li>Verrouillage Face ID</li><li>Tu exportes ou tu effaces tout, quand tu veux</li></ul>
-<p><a href="/confidentialite/">Lire la politique de confidentialité</a></p>
-</div>
-</section>
 
-{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
-{%- assign articles = site.posts | where: "lang", "fr" -%}
-{%- if articles.size > 0 %}
-<section class="blog-accueil">
-<p class="surtitre">Sur le blog</p>
-<h2 class="titre-section">Pour mieux comprendre tes émotions</h2>
-<div class="grille-articles">
-{%- for a in articles limit: 3 %}
-{%- assign m = a.date | date: "%-m" | minus: 1 %}
-<a class="carte-article" href="{{ a.url }}">
-{% include couverture.html article=a %}
-<div class="carte-article-texte"><p class="date">{{ a.date | date: "%-d" }} {{ mois[m] }} {{ a.date | date: "%Y" }}</p><h3>{{ a.title }}</h3><p>{{ a.description }}</p></div>
-</a>
-{%- endfor %}
-</div>
-<p class="plus"><a href="/blog/">Tous les articles →</a></p>
-</section>
-{%- endif %}
 
 <section class="final">
 <img src="/img/pose-accueil.webp" alt="" width="140" height="154" loading="lazy">
