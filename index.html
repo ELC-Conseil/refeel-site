@@ -2,7 +2,7 @@
 layout: base
 lang: fr
 title: "Journal d’humeur et suivi des émotions - Refeel"
-description: "Note ton humeur d’un geste avec Refeel. Au fil des jours, Refeel repère ce qui semble te porter ou te peser, et c’est toi qui dis si ça te parle."
+description: "Note ton humeur en quelques secondes avec Refeel. Au fil des jours, Refeel repère ce qui semble te porter ou te peser, et c’est toi qui dis si ça te parle."
 alt: /en/
 large: true
 classe: accueil
@@ -12,9 +12,10 @@ classe: accueil
 {% include pause.html %}
 <div class="wrap hero-grille">
 <div class="hero-texte">
-<h1><span class="ligne">Note ta journée d’un geste.</span><br><span class="accent">Refeel t’aide à y voir clair.</span></h1>
+<h1><span class="ligne">Note ta journée en quelques secondes.</span><br><span class="accent">Refeel t’aide à y voir clair.</span></h1>
 <p class="lead">Au fil des jours, Refeel repère ce qui semble te porter ou te peser, et c’est toi qui dis si ça te parle.</p>
-<ul class="humeurs" aria-label="Les cinq humeurs de Refeel">
+<p class="humeurs-legende" id="legende-humeurs">Tes cinq humeurs</p>
+<ul class="humeurs" aria-labelledby="legende-humeurs">
 <li><img src="/img/humeurs/vhard.webp" alt="" width="56" height="56">Très difficile</li>
 <li><img src="/img/humeurs/hard.webp" alt="" width="56" height="56">Difficile</li>
 <li><img src="/img/humeurs/mid.webp" alt="" width="56" height="56">Moyenne</li>
@@ -35,12 +36,12 @@ classe: accueil
 
 <div class="wrap suite-accueil">
 <section class="etapes">
-<h2 class="titre-section">Trois gestes pour mieux te connaître</h2>
+<h2 class="titre-section">Noter, voir, découvrir</h2>
 <div class="grille-etapes">
 <div class="card etape">
 <img class="ecran" src="/img/ecrans/fr/02-saisie-humeur-haut.webp" alt="Écran de saisie de Refeel : « Comment as-tu vécu ta journée ? », cinq humeurs de très difficile à très agréable" width="640" height="870" loading="lazy">
 <h3>Une humeur, et c’est noté</h3>
-<p>Un geste suffit. Si tu veux, ajoute tes émotions, ce que tu as fait, ton sommeil ou une photo.</p>
+<p>Quelques secondes suffisent. Si tu veux, ajoute tes émotions, ce que tu as fait, ton sommeil ou une photo.</p>
 </div>
 <div class="card etape">
 <img class="ecran" src="/img/ecrans/fr/06-stats-mois-haut.webp" alt="Statistiques d’octobre dans Refeel : 28 journées notées et la répartition des cinq humeurs du mois" width="640" height="870" loading="lazy">

@@ -5,7 +5,7 @@ fr:
     - { titre: "L’app", lien: "/app/", cle: app }
     - { titre: "Blog", lien: "/blog/", cle: blog }
     - { titre: "Questions", lien: "/questions/", cle: questions }
-    - { titre: "Contact", lien: "/aide/", cle: aide }
+    - { titre: "Aide et contact", lien: "/aide/", cle: aide }
   langue: English
   ariane_accueil: Accueil
   telecharger: "Télécharger sur iPhone"
@@ -14,7 +14,7 @@ fr:
     - { titre: "L’app en détail", lien: "/app/" }
     - { titre: "Blog", lien: "/blog/" }
     - { titre: "Questions", lien: "/questions/" }
-    - { titre: "Contact", lien: "/aide/" }
+    - { titre: "Aide et contact", lien: "/aide/" }
     - { titre: "Confidentialité", lien: "/confidentialite/" }
     - { titre: "Conditions", lien: "/conditions/" }
   editeur: "Refeel est une application éditée par EI - Erwan Le Cornec."
@@ -30,10 +30,10 @@ en:
   menu:
     - { titre: "The app", lien: "/en/app/", cle: app }
     - { titre: "Questions", lien: "/en/questions/", cle: questions }
-    - { titre: "Support", lien: "/en/support/", cle: aide }
+    - { titre: "Help & contact", lien: "/en/support/", cle: aide }
   langue: Français
   ariane_accueil: Home
-  telecharger: "Get the app"
+  telecharger: "Get it on iPhone"
   telecharger_long: "Get Refeel for iPhone (opens the App Store)"
   pied:
     - { titre: "The app in detail", lien: "/en/app/" }

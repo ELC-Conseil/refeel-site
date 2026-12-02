@@ -2,8 +2,8 @@
 layout: base
 lang: en
 title: "Refeel · A gentle, private journal"
-og_title: "Refeel · Log your day in one tap, see things more clearly"
-description: "Log your mood in one tap with Refeel. Day after day, Refeel spots what seems to lift you up or weigh you down, and you decide if it rings true. Your journal stays on your iPhone."
+og_title: "Refeel · Log your day in seconds, see things more clearly"
+description: "Log your mood in seconds with Refeel. Day after day, Refeel spots what seems to lift you up or weigh you down, and you decide if it rings true. Your journal stays on your iPhone."
 alt: /
 large: true
 classe: accueil
@@ -13,9 +13,10 @@ classe: accueil
 {% include pause.html %}
 <div class="wrap hero-grille">
 <div class="hero-texte">
-<h1><span class="ligne">Log your day in one tap.</span><br><span class="accent">Refeel helps you see more clearly.</span></h1>
+<h1><span class="ligne">Log your day in seconds.</span><br><span class="accent">Refeel helps you see more clearly.</span></h1>
 <p class="lead">Day after day, Refeel spots what seems to lift you up or weigh you down, and you decide if it rings true.</p>
-<ul class="humeurs" aria-label="The five moods in Refeel">
+<p class="humeurs-legende" id="legende-humeurs">Your five moods</p>
+<ul class="humeurs" aria-labelledby="legende-humeurs">
 <li><img src="/img/humeurs/vhard.webp" alt="" width="56" height="56">Very hard</li>
 <li><img src="/img/humeurs/hard.webp" alt="" width="56" height="56">Hard</li>
 <li><img src="/img/humeurs/mid.webp" alt="" width="56" height="56">Okay</li>
@@ -36,12 +37,12 @@ classe: accueil
 
 <div class="wrap suite-accueil">
 <section class="etapes">
-<h2 class="titre-section">Three simple steps to know yourself better</h2>
+<h2 class="titre-section">Log, see, discover</h2>
 <div class="grille-etapes">
 <div class="card etape">
 <img class="ecran" src="/img/ecrans/en/01-log-mood-grand.webp" alt="Refeel’s mood entry screen: “How was your day?” with five moods from very hard to very pleasant" width="320" height="695" loading="lazy">
 <h3>One mood, and it’s logged</h3>
-<p>One tap is enough. If you like, add your emotions, what you did, your sleep or a photo.</p>
+<p>A few seconds are enough. If you like, add your emotions, what you did, your sleep or a photo.</p>
 </div>
 <div class="card etape">
 <img class="ecran" src="/img/ecrans/en/04-stats-month.webp" alt="Refeel’s statistics for the month: how many days were logged and how your moods were spread" width="360" height="782" loading="lazy">
@@ -51,7 +52,7 @@ classe: accueil
 <div class="card etape">
 <img class="ecran" src="/img/ecrans/en/05-discovery-friends-grand.webp" alt="A Refeel discovery: of 19 moments with friends, 15 did you good, with the days listed below" width="320" height="695" loading="lazy">
 <h3>Discover what seems to do you good</h3>
-<p>Refeel suggests leads drawn from your days: exercise, friends, sleep… You decide if they ring true.</p>
+<p>Refeel suggests possible links drawn from your days: exercise, friends, sleep… You decide if they ring true.</p>
 </div>
 </div>
 <p class="plus"><a href="/en/app/">See the app in detail →</a></p>
@@ -86,7 +87,7 @@ classe: accueil
 <div>
 <h2>A word from the Refeel team</h2>
 <p>We created Refeel because we wanted a simple journal that helps you see more clearly, without judging you or reducing a day to a number. A journal that stays yours: on your iPhone, with no account and no ads.</p>
-<p>Every lead Refeel suggests comes from your own days, and you always have the last word. We read every message: if an idea comes to mind, write to us at <a href="mailto:support@elc-conseil.com">support@elc-conseil.com</a>.</p>
+<p>Every idea Refeel suggests comes from your own days, and you always have the last word. We read every message: if an idea comes to mind, write to us at <a href="mailto:support@elc-conseil.com">support@elc-conseil.com</a>.</p>
 <p class="signature">The Refeel team</p>
 </div>
 </section>
@@ -96,6 +97,7 @@ classe: accueil
 <h2>Ready to log your first day?</h2>
 {% include badge.html %}
 <p class="small muted" style="margin-top:14px">A question? See the <a href="/en/questions/">frequently asked questions</a>.</p>
-<p class="pas-un-soin">Refeel is a journal, not a treatment. If things are really bad, reach out now: in the US, call or text <a href="tel:988">988</a>; in the UK and Ireland, call Samaritans on <a href="tel:116123">116 123</a>, free, 24/7. Elsewhere, call your local emergency number.</p>
+<p class="pas-un-soin">Refeel is a journal, not a treatment. If things are really bad, reach out now, free, 24/7:</p>
+<ul class="numeros-aide"><li>US: call or text <a href="tel:988">988</a></li><li>UK and Ireland: Samaritans, <a href="tel:116123">116 123</a></li><li>Elsewhere: your local emergency number</li></ul>
 </section>
 </div>

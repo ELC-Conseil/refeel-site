@@ -61,7 +61,7 @@ en:
       ecran: 05-discovery-friends
       alt: "A Refeel discovery: of 19 moments with friends, 15 did you good, with the days listed below"
       texte:
-        - "Little by little, Refeel suggests leads drawn from your days: exercise, friends, sleep, work… Every discovery comes from your own data."
+        - "Little by little, Refeel suggests possible links drawn from your days: exercise, friends, sleep, work… Every discovery comes from your own data."
         - "And you decide whether it rings true."
     - titre: "Gain perspective"
       ecran: 07-perspective
