@@ -636,3 +636,14 @@ a { text-underline-offset: .18em; }
   .bulle { animation: none; }
   .liste-articles .carte-lien small { display: -webkit-box; }
 }
+/* Accueil : mot de l'équipe et rappel « pas un soin » */
+.mot-equipe { display: grid; grid-template-columns: 96px 1fr; gap: 24px; align-items: start; padding: 30px 32px; background: rgba(255, 255, 255, .84); }
+.mot-equipe h2 { font-size: clamp(24px, 3vw, 30px); }
+.mot-equipe p { max-width: 40em; }
+.mot-equipe .signature { font-style: italic; color: var(--ink); font-weight: 600; margin: 4px 0 0; }
+.pas-un-soin { font-size: 15.5px; color: var(--muted); max-width: 34em; margin: 14px auto 0; }
+.pas-un-soin a { font-weight: 600; }
+@media (max-width: 700px) {
+  .mot-equipe { grid-template-columns: 1fr; text-align: left; padding: 24px 20px; }
+  .mot-equipe img { width: 72px; }
+}
