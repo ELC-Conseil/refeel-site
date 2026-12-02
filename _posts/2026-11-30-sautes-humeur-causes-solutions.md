@@ -2,6 +2,7 @@
 title: "Sautes d’humeur : causes, solutions et quand consulter"
 titre_seo: "Sautes d’humeur : causes et solutions | Refeel"
 description: "Votre humeur change rapidement, parfois sans raison ? Découvrez les causes des sautes d’humeur, comment mieux les gérer et quand consulter."
+accroche: "Ton humeur change vite, parfois sans raison ? Ce qui peut jouer, comment mieux vivre ces variations et quand en parler à un professionnel."
 auteur: "Cécile Cauvin, psychologue"
 image: /img/pose-reflexion.webp
 couverture: /img/blog/sautes-humeur-visages.webp

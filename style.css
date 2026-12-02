@@ -529,7 +529,7 @@ p, li { text-wrap: pretty; }
 @media (max-width: 700px) {
   .mur { display: none; }
   .hero .pause { display: none; }
-  nav.menu a:not(.btn-nav) { display: inline-block; padding: 10px 4px; }
+  nav.menu a:not(.btn-nav):not(.lang) { display: inline-block; padding: 10px 4px; }
 }
 /* Articles : auteur, encadrés Refeel, boutons et captures */
 .auteur { font-size: 16px; color: var(--muted); font-style: italic; margin-top: -4px; }
@@ -545,4 +545,63 @@ p, li { text-wrap: pretty; }
   .captures { gap: 8px; }
   .captures .ecran { border-radius: 14px; border-width: 2px; }
   .encadre-refeel { padding: 18px; }
+}
+
+/* Critique Impeccable n° 2 */
+.evitement { position: absolute; left: 12px; top: -60px; z-index: 50; padding: 10px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; }
+.evitement:focus { top: 12px; }
+::selection { background: #F7C2A8; color: var(--ink); }
+a { text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--coral-texte); outline-offset: 3px; }
+.btn { background: var(--coral-texte); box-shadow: 0 8px 20px rgba(185, 71, 47, .25), inset 0 1px 0 rgba(255, 255, 255, .25); }
+.btn:hover { background: #A63E28; }
+
+/* Haut de page : les cinq humeurs, l'offre en une ligne */
+.humeurs { list-style: none; padding: 0; margin: 0 0 26px; display: flex; gap: 6px; }
+.humeurs li { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 84px; margin: 0; font-size: 14px; font-weight: 600; line-height: 1.2; color: var(--text); text-align: center; text-wrap: balance; }
+.humeurs img { width: 56px; height: 56px; }
+.rassure a { font-weight: 600; }
+.pause { display: inline-flex; align-items: center; gap: 7px; }
+.pause svg { fill: currentColor; flex-shrink: 0; }
+.pause .i-play, .sans-animation .pause .i-pause { display: none; }
+.sans-animation .pause .i-play { display: block; }
+
+/* Fondu entre le haut de page et le feuillage */
+.fondu { position: relative; height: 180px; margin-bottom: -180px; background: linear-gradient(180deg, var(--bg) 0%, rgba(252, 239, 226, 0) 100%); pointer-events: none; }
+.suite-accueil { position: relative; }
+
+/* Trois gestes : captures recadrées, plus grandes, tout aligné à gauche */
+.etape { text-align: left; }
+.etape .ecran { width: 100%; max-width: 280px; aspect-ratio: 640 / 870; object-fit: cover; object-position: top; border-radius: 24px; }
+
+/* Sections confidentialité, offre, blog */
+.suite-accueil .prive h2 { margin-bottom: 12px; }
+.suite-accueil .prive ul { margin-bottom: 14px; }
+.offre .cols .card h3 { margin-top: 6px; }
+.du-blog .carte-lien { max-width: 640px; }
+.carte-lien strong { line-height: 1.35; }
+
+/* Articles : lignes d'environ 70 caractères */
+.prose > p, .prose > ul, .prose > ol, .prose > h2, .prose > h3, .prose > blockquote, .encadre-refeel { max-width: 33em; }
+
+@media (max-width: 900px) {
+  .humeurs { justify-content: center; }
+  .etape { text-align: left; }
+  .du-blog .titre-section { text-align: center; }
+}
+@media (max-width: 700px) {
+  /* En-tête : logo et téléchargement sur une ligne, menu dessous */
+  header.top .wrap { position: relative; justify-content: flex-start; }
+  nav.menu { flex-basis: 100%; }
+  .btn-nav { display: inline-block; position: absolute; top: 2px; right: 18px; padding: 8px 14px; font-size: 15px; }
+  nav.menu a:not(.btn-nav):not(.lang) { display: inline-block; padding: 10px 4px; }
+  nav.menu .lang { padding: 6px 12px; }
+  .hero h1 { font-size: 32px; }
+  .humeurs { gap: 2px; margin-bottom: 20px; }
+  .humeurs li { width: 68px; font-size: 13px; }
+  .humeurs img { width: 48px; height: 48px; }
+  .etape { display: block; padding: 18px; }
+  .etape .ecran { width: 100%; max-width: 260px; margin: 0 auto 16px; border-radius: 20px; border-width: 4px; }
+  .etape h3 { font-size: 20px; }
+  .fondu { height: 120px; margin-bottom: -120px; }
 }

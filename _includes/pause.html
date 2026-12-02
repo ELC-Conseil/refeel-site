@@ -1,9 +1,9 @@
 {%- assign t = site.data.textes[page.lang] -%}
-<button class="pause" type="button" data-pause="{{ t.pause }}" data-play="{{ t.reprendre }}" aria-pressed="false">{{ t.pause }}</button>
+<button class="pause" type="button" data-pause="{{ t.pause }}" data-play="{{ t.reprendre }}" aria-controls="mur" aria-pressed="false"><svg class="i-pause" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><rect x="3" y="2.5" width="3.4" height="11" rx="1"/><rect x="9.6" y="2.5" width="3.4" height="11" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 2.6v10.8a.8.8 0 0 0 1.2.7l8.6-5.4a.8.8 0 0 0 0-1.4L5.2 1.9A.8.8 0 0 0 4 2.6z"/></svg><span>{{ t.pause }}</span></button>
 <script>
 (function () {
   var b = document.querySelector('.pause'), h = document.documentElement;
-  function set(p) { h.classList.toggle('sans-animation', p); b.setAttribute('aria-pressed', p); b.textContent = p ? b.dataset.play : b.dataset.pause; }
+  function set(p) { h.classList.toggle('sans-animation', p); b.setAttribute('aria-pressed', p); b.querySelector('span').textContent = p ? b.dataset.play : b.dataset.pause; }
   var r = window.matchMedia('(prefers-reduced-motion: reduce)').matches, s = null;
   try { s = localStorage.getItem('refeel-animation'); } catch (e) {}
   set(s ? s === 'pause' : r);

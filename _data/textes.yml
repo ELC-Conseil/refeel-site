@@ -5,10 +5,11 @@ fr:
     - { titre: "L’app", lien: "/app/", cle: app }
     - { titre: "Blog", lien: "/blog/", cle: blog }
     - { titre: "Questions", lien: "/questions/", cle: questions }
-    - { titre: "Aide", lien: "/aide/", cle: aide }
+    - { titre: "Contact", lien: "/aide/", cle: aide }
   langue: English
   ariane_accueil: Accueil
-  telecharger: "Télécharger l’app"
+  telecharger: "Télécharger sur iPhone"
+  telecharger_long: "Télécharger Refeel sur iPhone (ouvre l’App Store)"
   pied:
     - { titre: "L’app en détail", lien: "/app/" }
     - { titre: "Blog", lien: "/blog/" }
@@ -33,6 +34,7 @@ en:
   langue: Français
   ariane_accueil: Home
   telecharger: "Get the app"
+  telecharger_long: "Get Refeel for iPhone (opens the App Store)"
   pied:
     - { titre: "The app in detail", lien: "/en/app/" }
     - { titre: "Questions", lien: "/en/questions/" }
