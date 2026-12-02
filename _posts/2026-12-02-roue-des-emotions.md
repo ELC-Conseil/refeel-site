@@ -1,8 +1,8 @@
 ---
 title: "Roue des émotions : comment identifier et comprendre ce que vous ressentez ?"
 titre_seo: "Roue des émotions : PDF gratuit et mode d’emploi · Refeel"
-description: "Mettez des mots justes sur ce que vous ressentez avec la roue des émotions Refeel : 74 émotions et ressentis, leurs définitions et des exercices. PDF gratuit."
-accroche: "74 émotions et ressentis pour mettre des mots justes sur ce que vous vivez, en PDF gratuit."
+description: "Mettez des mots justes sur ce que vous ressentez avec la roue des émotions Refeel : 6 émotions principales déclinées en 68 émotions et ressentis, avec leurs définitions. PDF gratuit."
+accroche: "6 émotions principales et 68 émotions et ressentis pour mettre des mots justes sur ce que vous vivez, en PDF gratuit."
 auteur: "Cécile Cauvin, psychologue"
 image: /img/pose-reflexion.webp
 couverture: /img/blog/roue-emotions-couverture.webp
@@ -33,7 +33,7 @@ La roue des émotions est un outil simple et visuel qui permet de développer ce
 
 ## La roue des émotions Refeel à télécharger gratuitement
 
-La roue des émotions Refeel rassemble 74 émotions et ressentis, organisés autour de six grandes familles émotionnelles : la colère, la joie, la tristesse, la peur, la honte et le dégoût.
+La roue des émotions Refeel s’organise autour de 6 émotions principales, déclinées en 68 émotions et ressentis : la colère, la joie, la tristesse, la peur, la honte et le dégoût.
 
 Elle vous permet de partir d’une émotion générale pour identifier plus précisément ce que vous ressentez.
 
@@ -155,7 +155,7 @@ Avec Refeel, notez vos émotions, votre humeur, votre sommeil, votre stress et v
 {% include bouton.html texte="Découvrir Refeel" lien="/" %}
 </div>
 
-## Les 74 émotions et ressentis de la roue Refeel : définitions
+## Les 6 émotions principales et leurs 68 émotions et ressentis : définitions
 
 Quelle différence existe-t-il entre la frustration et l’agacement ? Entre la honte et la culpabilité ? Entre la peur et l’anxiété ?
 
