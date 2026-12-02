@@ -14,19 +14,19 @@ classe: accueil
 <div class="hero-texte">
 <h1><span class="ligne">Note ta journée d’un geste.</span><br><span class="accent">Refeel t’aide à y voir clair.</span></h1>
 <p class="lead">Au fil des jours, Refeel repère ce qui semble aller avec tes bonnes journées, et c’est toi qui dis si ça te parle.</p>
-<ul class="humeurs" aria-label="Les cinq humeurs de Refeel">
+<a class="humeurs-lien" href="/app/" aria-label="Les cinq humeurs de Refeel : très difficile, difficile, moyenne, agréable, très agréable. Voir l’app en détail"><ul class="humeurs" aria-hidden="true">
 <li><img src="/img/humeurs/vhard.webp" alt="" width="56" height="56">Très difficile</li>
 <li><img src="/img/humeurs/hard.webp" alt="" width="56" height="56">Difficile</li>
 <li><img src="/img/humeurs/mid.webp" alt="" width="56" height="56">Moyenne</li>
 <li><img src="/img/humeurs/good.webp" alt="" width="56" height="56">Agréable</li>
 <li><img src="/img/humeurs/vgood.webp" alt="" width="56" height="56">Très agréable</li>
-</ul>
+</ul></a>
 <div class="actions">{% include badge.html sans_android=true %}</div>
-<p class="rassure">L’essentiel est gratuit, sans limite de temps et sans compte. <a href="#offre">Ce qu’ajoute Premium</a></p>
+<p class="rassure">Sur iPhone, Android bientôt. L’essentiel est gratuit, sans limite de temps et sans compte. <a href="#offre">Ce qu’ajoute Premium</a></p>
 </div>
 <div class="hero-visuel">
 <div class="telephone"><img src="/img/ecrans/fr/01-accueil-calendrier-grand.webp" alt="L’écran Mon calendrier de Refeel : la pousse qui grandit avec les journées notées et les humeurs du mois d’octobre" width="320" height="695"></div>
-<div class="bulle b1"><img src="/img/pose-stats.webp" alt="" width="40" height="40"><span><small>Ta pousse grandit</small>84 jours notés, sans reproche</span></div>
+<div class="bulle b1"><img src="/img/pose-stats.webp" alt="" width="40" height="40"><span><small>Ta pousse grandit</small>84 journées notées, à ton rythme</span></div>
 <div class="bulle b3"><span class="pastille" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="#356019"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="#356019" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><small>Sans compte</small>Ton journal reste sur ton iPhone</span></div>
 </div>
 </div>
@@ -66,6 +66,7 @@ classe: accueil
 <li>Verrouillage Face ID</li>
 <li>Une sauvegarde que tu ranges où tu veux</li>
 <li>Tu exportes ou tu effaces tout, quand tu veux</li>
+<li>Une seule chose part, une fois : tes deux réponses de l’accueil, anonymes, sans rien de ton journal</li>
 </ul>
 <p><a href="/confidentialite/">Lire la politique de confidentialité</a></p>
 </div>
@@ -74,14 +75,14 @@ classe: accueil
 <section class="offre" id="offre">
 <h2 class="titre-section">L’essentiel gratuit, pour toujours</h2>
 <div class="cols">
-<div class="card"><span class="pill free">Gratuit</span><h3>Sans limite de temps</h3><ul><li>Ta saisie complète, le calendrier et les statistiques essentielles</li><li>Ta première découverte, en entier, et deux éclairages par semaine</li><li>Le verrouillage, la sauvegarde et l’export de tes données</li></ul></div>
-<div class="card"><span class="pill prem">Premium</span><h3>Pour aller plus loin</h3><ul><li>Toutes tes découvertes, liens et tendances</li><li>Toute la bibliothèque d’éclairages</li><li>Ton journal PDF illustré</li></ul><p class="small muted">Si Premium s’arrête, ton journal et tes photos restent là. <a href="/conditions/">Voir les conditions</a></p></div>
+<div class="card"><span class="pill free">Gratuit</span><h3>Sans limite de temps</h3><ul><li>Ta saisie complète, le calendrier et les statistiques essentielles</li><li>Ta première découverte, en entier : ce qui semble aller avec tes humeurs</li><li>Deux éclairages par semaine, de courtes fiches pour mieux comprendre tes émotions</li><li>Le verrouillage, la sauvegarde et l’export de tes données</li></ul></div>
+<div class="card"><span class="pill prem">Premium</span><h3>Pour aller plus loin</h3><ul><li>Toutes tes découvertes, et les liens entre tes humeurs, tes activités et tes jours de la semaine</li><li>Toutes les fiches d’éclairage, quand tu veux</li><li>Ton journal PDF illustré</li></ul><p class="small muted">Si Premium s’arrête, ton journal et tes photos restent là. <a href="/conditions/">Voir les conditions</a></p></div>
 </div>
 </section>
 
 <section class="du-blog">
-<h2 class="titre-section">Du blog</h2>
-{% include dernier-article.html %}
+<h2 class="titre-section">À lire sur le blog</h2>
+{% include dernier-article.html nombre=3 %}
 </section>
 
 <section class="final">

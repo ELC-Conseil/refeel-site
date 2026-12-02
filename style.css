@@ -610,3 +610,29 @@ a { text-underline-offset: .18em; }
   nav.menu { gap: 2px 8px; font-size: 15.5px; }
   .btn-nav { padding: 7px 12px; font-size: 14.5px; }
 }
+
+/* Critique Impeccable n° 3 */
+.accent { color: #C24A30; }
+.pause:hover { color: var(--coral-texte); }
+.hero .pause { top: auto; bottom: 18px; }
+.mur-col img { opacity: .45; }
+@media (prefers-reduced-motion: reduce) { .mur-col, .bulle { animation: none !important; } }
+.btn-nav { background: transparent; color: var(--coral-texte) !important; border: 1.5px solid var(--coral-texte); box-shadow: none; }
+.btn-nav:hover { background: rgba(185, 71, 47, .08); filter: none; }
+.humeurs-lien { display: inline-block; text-decoration: none; color: inherit; border-radius: 16px; }
+.humeurs-lien:hover .humeurs li { color: var(--coral-texte); }
+.etapes .plus { text-align: left; }
+.liste-articles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.liste-articles .carte-lien, .du-blog .carte-lien { max-width: none; align-items: flex-start; }
+.liste-articles .carte-lien small { -webkit-line-clamp: 3; }
+@media (max-width: 900px) {
+  .liste-articles { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+  .etapes .plus { text-align: center; }
+}
+@media (max-width: 700px) {
+  .telephone { width: 200px; border-radius: 38px; padding: 8px; }
+  .telephone img { border-radius: 31px; }
+  .telephone::before { top: 15px; width: 62px; height: 18px; margin-left: -31px; }
+  .bulle { animation: none; }
+  .liste-articles .carte-lien small { display: -webkit-box; }
+}

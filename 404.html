@@ -17,3 +17,4 @@ permalink: /404.html
 </ul>
 <p class="small muted" lang="en">Page not found. <a href="/en/">Back to the English home page</a>.</p>
 </section>
+<script>if (location.pathname.indexOf('/en/') === 0) { document.documentElement.lang = 'en'; document.title = 'Page not found · Refeel'; var c = document.querySelector('.introuvable'); c.querySelector('h1').textContent = 'This page got lost'; c.querySelector('p').textContent = 'The address may be mistyped, or the page has moved. No worries, here is where to go next:'; var l = c.querySelectorAll('.liens-introuvable a'), t = [['/en/', 'Home'], ['/en/app/', 'The app in detail'], ['/en/questions/', 'Questions'], ['/en/support/', 'Help & contact']]; l.forEach(function (a, i) { a.href = t[i][0]; a.textContent = t[i][1]; }); c.querySelector('p[lang]').innerHTML = 'Page introuvable. <a href="/">Retour à l’accueil en français</a>.'; c.querySelector('p[lang]').lang = 'fr'; }</script>

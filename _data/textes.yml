@@ -14,7 +14,7 @@ fr:
     - { titre: "L’app en détail", lien: "/app/" }
     - { titre: "Blog", lien: "/blog/" }
     - { titre: "Questions", lien: "/questions/" }
-    - { titre: "Aide et contact", lien: "/aide/" }
+    - { titre: "Contact", lien: "/aide/" }
     - { titre: "Confidentialité", lien: "/confidentialite/" }
     - { titre: "Conditions", lien: "/conditions/" }
   editeur: "Refeel est une application éditée par EI - Erwan Le Cornec."
