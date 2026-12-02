@@ -647,3 +647,7 @@ a { text-underline-offset: .18em; }
   .mot-equipe { grid-template-columns: 1fr; text-align: left; padding: 24px 20px; }
   .mot-equipe img { width: 72px; }
 }
+/* Badge officiel d'Apple (servi par les outils marketing d'Apple) */
+.badge-store.badge-officiel { height: auto; padding: 0; background: none; border: 0; border-radius: 0; display: inline-block; line-height: 0; }
+.badge-officiel img { height: 56px; width: auto; display: block; }
+@media (max-width: 700px) { .badge-officiel img { height: 48px; } }
