@@ -32,7 +32,7 @@ body {
   font-size: 18px;
   line-height: 1.5;
   color: var(--text);
-  background: var(--bg) url('/img/feuillage.webp') center top / cover fixed no-repeat;
+  background: linear-gradient(rgba(252, 239, 226, .55), rgba(252, 239, 226, .55)) fixed, var(--bg) url('/img/feuillage.webp') center top / cover fixed no-repeat;
   min-height: 100vh;
 }
 
@@ -481,7 +481,7 @@ body.large main.wrap { max-width: 1100px; }
   .badge-store, .carte-article, .points button, .faq summary::after { transition: none; }
   .carrousel-piste { scroll-behavior: auto; }
 }
-@media (min-width: 901px) { .hero h1 .ligne { white-space: nowrap; } }
+
 
 /* ------------------------------------------------------------------ */
 /* Accueil : la suite sous le haut de page                             */
@@ -718,3 +718,9 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
   .plus a, footer p a { display: inline-block; padding: 12px 4px; }
 }
 .mot-equipe .signature + .rappel-soin { margin-top: 14px; }
+
+/* Critique Impeccable n° 6 : titre de l'accueil dans la grille, numéros d'aide */
+.hero-grille { grid-template-columns: minmax(0, 1fr) minmax(360px, .8fr); }
+.hero .lead { max-width: 30em; }
+.numeros-aide a { padding: 10px 10px; margin: 0 -4px; }
+@media (min-width: 901px) and (max-width: 1180px) { .b1 { right: 0; } }

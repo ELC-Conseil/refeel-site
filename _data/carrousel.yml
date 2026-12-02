@@ -8,7 +8,7 @@ fr:
       ecran: 02-saisie-humeur
       alt: "Écran de saisie de Refeel : « Comment as-tu vécu ta journée ? », cinq humeurs de très difficile à très agréable"
       texte:
-        - "Chaque jour, Refeel te demande comment tu as vécu ta journée. Une humeur sur cinq, un geste, et c’est noté."
+        - "Chaque jour, Refeel te demande comment tu as vécu ta journée. Une humeur sur cinq, et c’est noté."
         - "Pas de bonne ou de mauvaise réponse : sans jugement, sans diagnostic."
     - titre: "Ajoute ce qui compte pour toi"
       ecran: 04-saisie-moments
@@ -49,7 +49,7 @@ en:
       ecran: 01-log-mood
       alt: "Refeel’s mood entry screen: “How was your day?” with five moods from very hard to very pleasant"
       texte:
-        - "Each day, Refeel asks how your day went. One mood out of five, one tap, and it’s logged."
+        - "Each day, Refeel asks how your day went. One mood out of five, and it’s logged."
         - "If you like, add your emotions, what you did, your energy, your sleep, a note or a photo. No judgment, no diagnosis."
     - titre: "See your month at a glance"
       ecran: 02-calendar
