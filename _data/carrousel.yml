@@ -57,11 +57,11 @@ en:
       texte:
         - "Your calendar fills up with little moods, day after day."
         - "Your statistics show the month, the year, and how your mood varies."
-    - titre: "Spot what does you good"
+    - titre: "Spot what seems to do you good"
       ecran: 05-discovery-friends
       alt: "A Refeel discovery: of 19 moments with friends, 15 did you good, with the days listed below"
       texte:
-        - "Little by little, Refeel links your moods to your days: exercise, friends, sleep, work… Every discovery comes from your own data."
+        - "Little by little, Refeel suggests leads drawn from your days: exercise, friends, sleep, work… Every discovery comes from your own data."
         - "And you decide whether it rings true."
     - titre: "Gain perspective"
       ecran: 07-perspective

@@ -651,3 +651,28 @@ a { text-underline-offset: .18em; }
 .badge-store.badge-officiel { height: auto; padding: 0; background: none; border: 0; border-radius: 0; display: inline-block; line-height: 0; }
 .badge-officiel img { height: 56px; width: auto; display: block; }
 @media (max-width: 700px) { .badge-officiel img { height: 48px; } }
+
+/* Critique Impeccable n° 4 */
+.suite-accueil { max-width: 1180px; }
+.hero .pause { top: calc(min(100svh, 940px) - 56px); bottom: auto; }
+.humeurs { cursor: default; }
+nav.menu a[aria-current="page"] { color: var(--coral-texte); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.mot-equipe p { max-width: 36em; }
+.mot-equipe .signature { font-weight: 400; }
+.prive p, .prive li { max-width: 36em; }
+.pas-un-soin a { display: inline-block; padding: 12px 4px; margin: -12px -4px; }
+.offre a, .final .small a, .prive p a, .mot-equipe a { padding: 12px 0; margin: -12px 0; }
+.badges { flex-direction: column; align-items: flex-start; gap: 10px; }
+.final .badges { align-items: center; }
+@media (max-width: 900px) { .actions .badges { align-items: center; } }
+@media (max-width: 700px) {
+  .etape { display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; align-items: center; padding: 16px; }
+  .etape .ecran { width: 96px; max-width: 96px; border-radius: 16px; border-width: 3px; margin: 0; grid-row: span 2; }
+  .etape h3 { font-size: 19px; margin-bottom: 4px; align-self: end; min-height: 0; }
+  .etape p { align-self: start; font-size: 16px; line-height: 1.4; }
+  .prive .ecran { display: none; }
+  nav.menu .lang, .btn-nav { min-height: 44px; display: inline-flex; align-items: center; }
+  header.top .wrap { align-items: center; }
+  .btn-nav { top: -3px; }
+}
+.hero .pause { right: auto; left: 18px; }

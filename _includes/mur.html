@@ -1,6 +1,6 @@
-{%- comment -%} Fond animé : colonnes de captures qui montent et descendent en alternance {%- endcomment -%}
+{%- comment -%} Fond animé : colonnes de captures qui montent et descendent en alternance. Les 3 premières colonnes, cachées par le voile derrière le texte, restent vides pour alléger la page. {%- endcomment -%}
 <div class="mur" id="mur" aria-hidden="true"><div class="mur-plan">
 {%- for col in site.data.ecrans[page.lang] %}
-<div class="mur-col">{% for e in col %}<img src="/img/ecrans/{{ page.lang }}/{{ e }}.webp" alt="" width="180" height="391" loading="lazy" decoding="async">{% endfor %}{% for e in col %}<img src="/img/ecrans/{{ page.lang }}/{{ e }}.webp" alt="" width="180" height="391" loading="lazy" decoding="async">{% endfor %}</div>
+<div class="mur-col">{% if forloop.index > 3 %}{% for e in col %}<img src="/img/ecrans/{{ page.lang }}/{{ e }}.webp" alt="" width="180" height="391" loading="lazy" decoding="async">{% endfor %}{% for e in col %}<img src="/img/ecrans/{{ page.lang }}/{{ e }}.webp" alt="" width="180" height="391" loading="lazy" decoding="async">{% endfor %}{% endif %}</div>
 {%- endfor %}
 </div></div>
