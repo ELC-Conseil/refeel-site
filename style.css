@@ -724,3 +724,29 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
 .hero .lead { max-width: 30em; }
 .numeros-aide a { padding: 10px 10px; margin: 0 -4px; }
 @media (min-width: 901px) and (max-width: 1180px) { .b1 { right: 0; } }
+
+/* Article roue des émotions : tableaux, familles dépliables, aperçu de la roue */
+.prose table { width: 100%; max-width: 40em; border-collapse: collapse; margin: 18px 0 24px; font-size: 16.5px; line-height: 1.45; background: rgba(255, 255, 255, .7); border-radius: 16px; overflow: hidden; }
+.prose th { text-align: left; color: var(--ink); font-weight: 600; background: var(--premium-bg); padding: 11px 16px; }
+.prose td { padding: 10px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+.prose td:first-child { color: var(--ink); font-weight: 600; width: 34%; }
+.familles { max-width: 40em; margin: 18px 0 26px; }
+.familles details { background: rgba(255, 255, 255, .85); border: 0; border-radius: 18px; padding: 0; margin: 0 0 12px; box-shadow: 0 8px 22px rgba(150, 90, 60, .1); }
+.familles summary { list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 22px; }
+.familles summary::-webkit-details-marker { display: none; }
+.familles summary h3 { margin: 0; font-size: 21px; }
+.familles summary::after { content: "+"; color: var(--coral); font-size: 28px; font-weight: 400; line-height: 1; transition: transform .2s ease; flex: none; }
+.familles details[open] summary::after { transform: rotate(45deg); }
+.familles .famille-corps { padding: 0 22px 18px; }
+.familles .famille-corps p { margin: 0 0 4px; }
+.familles table { margin: 12px 0 0; background: transparent; font-size: 16px; }
+.familles td { padding: 9px 12px 9px 0; }
+.familles th { padding: 10px 12px; }
+.prose img.roue-apercu { max-height: 640px; box-shadow: var(--shadow); }
+@media (max-width: 600px) {
+  .prose table { font-size: 15px; }
+  .prose td, .prose th { padding: 9px 10px; }
+  .familles summary { padding: 14px 16px; }
+  .familles summary h3 { font-size: 19px; }
+  .familles .famille-corps { padding: 0 14px 14px; }
+}
