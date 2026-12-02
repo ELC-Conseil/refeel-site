@@ -27,3 +27,17 @@ teinte: bleu
    - `[texte du lien](https://adresse)` pour un lien
 
 L'article apparaît automatiquement sur la page Blog, sur l'accueil (le plus récent) et dans le flux RSS, une ou deux minutes après l'enregistrement sur GitHub.
+
+## Envoyer un texte à Claude pour l'intégrer
+
+Un fichier Word suffit. La charte complète du site est dans le document « Charte graphique du site Refeel » du projet.
+
+- Tout en haut, avant le titre : `[TITLE] titre pour Google` (60 caractères maximum) et `[DESCRIPTION] résumé affiché dans Google` (120 à 155 caractères). S'ils manquent, Claude en propose.
+- Style **Titre 1** pour le titre de la page (un seul), **Titre 2** et **Titre 3** pour les intertitres.
+- Étiquettes entre crochets, seules sur leur ligne : `[BOUTON] texte → adresse`, `[BOUTON APP STORE]`, `[CITATION]`, `[ENCADRÉ]`, `[GRATUIT]`, `[PREMIUM]`, `[LÉGENDE] texte sous l'image`, `[Claude : …]` pour une capture d'écran ou une consigne qui n'apparaît pas sur le site.
+
+## Texte alternatif des images (alt)
+
+Chaque capture d'écran ajoutée au site reçoit un texte alternatif (`alt`), rédigé par Claude sans qu'on ait à le fournir : une phrase de 80 à 125 caractères qui décrit précisément ce que montre l'écran, en reprenant naturellement les mots de la page. Pas de liste de mots-clés. Les images décoratives (mascotte, fond animé) gardent un `alt=""` vide.
+
+Dans un article en Markdown : `![Description précise de la capture](/img/blog/ma-capture.webp)`
