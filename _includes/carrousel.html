@@ -5,7 +5,7 @@
 {%- for s in d.diapos %}
 <div class="diapo" role="group" aria-roledescription="{% if page.lang == 'fr' %}diapositive{% else %}slide{% endif %}" aria-label="{{ forloop.index }} / {{ d.diapos.size }}">
 <div class="diapo-texte">
-<h2><span class="numero">{{ forloop.index }}</span>{{ s.titre }}</h2>
+<h2><span class="numero" aria-hidden="true">{{ forloop.index }}</span>{{ s.titre }}</h2>
 {% for para in s.texte %}<p>{{ para }}</p>{% endfor %}
 </div>
 <div class="diapo-ecran"><div class="telephone petit"><img src="/img/ecrans/{{ page.lang }}/{{ s.ecran }}-grand.webp" alt="{{ s.alt }}" width="320" height="695" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"></div></div>
@@ -15,6 +15,7 @@
 <div class="carrousel-commandes">
 <button type="button" class="fleche-c prec" aria-label="{{ d.prec }}">←</button>
 <div class="points">{% for s in d.diapos %}<button type="button" aria-label="{{ forloop.index }} : {{ s.titre }}"></button>{% endfor %}</div>
+<span class="compteur" aria-hidden="true">1 / {{ d.diapos.size }}</span>
 <button type="button" class="fleche-c suiv" aria-label="{{ d.suiv }}">→</button>
 </div>
 </section>
@@ -27,6 +28,7 @@
   function maj() {
     var i = courante();
     points.forEach(function (p, k) { p.setAttribute('aria-current', k === i ? 'true' : 'false'); });
+    c.querySelector('.compteur').textContent = (i + 1) + ' / ' + diapos.length;
     c.querySelector('.prec').disabled = i === 0;
     c.querySelector('.suiv').disabled = i === diapos.length - 1;
   }
