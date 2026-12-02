@@ -605,3 +605,8 @@ a { text-underline-offset: .18em; }
   .etape h3 { font-size: 20px; }
   .fondu { height: 120px; margin-bottom: -120px; }
 }
+@media (min-width: 901px) { .etape h3 { min-height: 2.2em; display: flex; align-items: flex-end; } }
+@media (max-width: 700px) {
+  nav.menu { gap: 2px 8px; font-size: 15.5px; }
+  .btn-nav { padding: 7px 12px; font-size: 14.5px; }
+}
