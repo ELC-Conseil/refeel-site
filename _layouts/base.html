@@ -34,12 +34,12 @@
 <meta name="theme-color" content="#FCEFE2">
 <meta name="google-site-verification" content="ezP0WoVmK71Yv5ERtrTTchoBfaz3QdP-uOzA70MTjiQ">
 <link rel="alternate" type="application/rss+xml" title="Blog Refeel" href="/blog/feed.xml">
-<link rel="stylesheet" href="/style.css?v=7">
+<link rel="stylesheet" href="/style.css?v=8">
 </head>
 <body{% if page.classe %} class="{{ page.classe }}"{% endif %}>
 <a class="evitement" href="#contenu">{% if page.lang == 'fr' %}Aller au contenu{% else %}Skip to content{% endif %}</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="{{ t.accueil }}"><img src="/img/logo.webp" alt="Refeel" width="138" height="46"></a>
+<a class="brand" href="{{ t.accueil }}"{% if page.url == t.accueil %} aria-current="page"{% endif %}><img src="/img/logo.webp" alt="Refeel" width="138" height="46"></a>
 {%- assign rubrique = page.nav -%}{%- if page.layout == "article" %}{% assign rubrique = "blog" %}{% endif %}
 <nav class="menu">{% for m in t.menu %}<a href="{{ m.lien }}"{% if rubrique == m.cle %} aria-current="page"{% endif %}>{{ m.titre }}</a>{% endfor %}<a class="lang" href="{% if page.alt %}{{ page.alt }}{% elsif page.lang == 'fr' %}/en/{% else %}/{% endif %}" hreflang="{% if page.lang == 'fr' %}en{% else %}fr{% endif %}"><span class="lang-long">{{ t.langue }}</span><span class="lang-court" aria-hidden="true">{% if page.lang == "fr" %}EN{% else %}FR{% endif %}</span></a><a class="btn-nav" href="{{ t.app_store }}" aria-label="{{ t.telecharger_long }}">{{ t.telecharger }}</a></nav>
 </div></header>

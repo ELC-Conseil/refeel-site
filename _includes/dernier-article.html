@@ -5,7 +5,7 @@
 {%- for p in posts_fr limit: n %}
 <a class="carte-lien" href="{{ p.url }}">
 <img src="{{ p.image | default: '/img/pose-lecture.webp' }}" alt="" width="56" height="56">
-<span><strong>{{ p.title }}</strong><small>{{ p.accroche | default: p.description | truncatewords: 14, "…" }}</small></span>
+<span><strong>{{ p.title }}</strong><small>{{ p.accroche | default: p.description }}</small></span>
 <span class="fleche" aria-hidden="true">→</span>
 </a>
 {%- endfor %}

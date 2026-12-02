@@ -1,6 +1,7 @@
 ---
 title: "Un journal intime qui reste intime"
 description: "Ce que tu écris dans Refeel reste sur ton iPhone. Voici pourquoi c’est important pour écrire librement, et comment tu gardes la main sur ton journal."
+accroche: "Ce que tu écris reste sur ton iPhone. Pourquoi ça compte pour écrire librement."
 teinte: lavande
 image: /img/serenite.webp
 ---

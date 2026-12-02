@@ -706,3 +706,15 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
   nav.menu { gap: 2px 7px; font-size: 14.5px; }
   nav.menu a:not(.btn-nav):not(.lang) { padding: 12px 2px; }
 }
+
+/* Critique Impeccable n° 5, finitions */
+.suite-accueil .card h2, .suite-accueil .prive h2, .mot-equipe h2 { font-size: clamp(26px, 3.2vw, 32px); }
+.offre .cols .card h3 { margin-bottom: 12px; }
+.carte-lien .fleche { color: var(--coral-texte); }
+.rappel-soin { font-size: 15.5px; color: var(--muted); margin-top: 4px; }
+.rappel-soin a { display: inline-block; padding: 12px 4px; margin: -12px -4px; font-weight: 600; }
+@media (min-width: 901px) { .b1 { top: 1%; right: -6%; } }
+@media (max-width: 700px) {
+  .plus a, footer p a { display: inline-block; padding: 12px 4px; }
+}
+.mot-equipe .signature + .rappel-soin { margin-top: 14px; }
