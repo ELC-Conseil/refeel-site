@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.titre_seo | default: page.title }}</title>
+<title>{% if page.titre_seo %}{{ page.titre_seo }}{% elsif page.layout == "article" %}{{ page.title }} · Refeel{% else %}{{ page.title }}{% endif %}</title>
 <meta name="description" content="{{ page.description }}">
 <link rel="icon" type="image/png" href="/img/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -15,7 +15,7 @@
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{% if page.lang == 'fr' %}{{ page.url | replace: 'index.html', '' }}{% else %}{{ page.alt }}{% endif %}">
 {%- endif %}
 {%- if page.classe == 'accueil' %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Refeel","operatingSystem":"iOS","applicationCategory":"HealthApplication","description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url | replace: 'index.html', '' }}","image":"{{ site.url }}/img/icone.png","inLanguage":"{{ page.lang }}","installUrl":{{ site.data.textes[page.lang].app_store | jsonify }},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"EI - Erwan Le Cornec"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Refeel","operatingSystem":"iOS","applicationCategory":"HealthApplication","description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url | replace: 'index.html', '' }}","image":"{{ site.url }}/img/icone.png","inLanguage":"{{ page.lang }}","installUrl":{{ site.data.textes[page.lang].app_store | jsonify }},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"Erwan Le Cornec (EI)"}}</script>
 {%- endif %}
 {%- if page.layout == 'article' %}
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}",{% if page.auteur %}"author":{"@type":"Person","name":{{ page.auteur | split: "," | first | jsonify }}},{% endif %}"inLanguage":"fr","mainEntityOfPage":"{{ site.url }}{{ page.url }}","image":"{{ site.url }}{{ page.couverture | default: '/img/partage.jpg' }}","publisher":{"@type":"Organization","name":"Refeel","logo":{"@type":"ImageObject","url":"{{ site.url }}/img/logo.png"}}}</script>
@@ -34,7 +34,7 @@
 <meta name="theme-color" content="#FCEFE2">
 <meta name="google-site-verification" content="ezP0WoVmK71Yv5ERtrTTchoBfaz3QdP-uOzA70MTjiQ">
 <link rel="alternate" type="application/rss+xml" title="Blog Refeel" href="/blog/feed.xml">
-<link rel="stylesheet" href="/style.css?v=8">
+<link rel="stylesheet" href="/style.css?v=9">
 </head>
 <body{% if page.classe %} class="{{ page.classe }}"{% endif %}>
 <a class="evitement" href="#contenu">{% if page.lang == 'fr' %}Aller au contenu{% else %}Skip to content{% endif %}</a>
