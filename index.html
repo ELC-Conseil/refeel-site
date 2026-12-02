@@ -26,3 +26,65 @@ classe: accueil
 </div>
 {% include pause.html %}
 </section>
+
+<div class="wrap suite-accueil">
+<section class="etapes">
+<p class="surtitre">Comment ça marche</p>
+<h2 class="titre-section">Trois gestes pour mieux te connaître</h2>
+<div class="grille-etapes">
+<div class="card etape">
+<img class="ecran" src="/img/ecrans/fr/02-saisie-humeur-grand.webp" alt="Écran de saisie de Refeel : « Comment as-tu vécu ta journée ? », cinq humeurs de très difficile à très agréable" width="320" height="695" loading="lazy">
+<h3>Note ta journée en quelques secondes</h3>
+<p>Une humeur sur cinq, un geste, et c’est noté. Si tu veux, ajoute tes émotions, ce que tu as fait, ton sommeil ou une photo.</p>
+</div>
+<div class="card etape">
+<img class="ecran" src="/img/ecrans/fr/06-stats-mois-grand.webp" alt="Statistiques d’octobre dans Refeel : 28 journées notées, la répartition des humeurs et une variation moyenne de 7,2 sur 10" width="320" height="695" loading="lazy">
+<h3>Vois ton mois d’un coup d’œil</h3>
+<p>Ton calendrier se remplit de petites humeurs. Tes statistiques montrent ton mois, ton année et tes variations, sans jargon.</p>
+</div>
+<div class="card etape">
+<img class="ecran" src="/img/ecrans/fr/11-decouverte-amis-grand.webp" alt="Découverte de Refeel : sur 19 moments entre amis, 15 ont fait du bien, avec le détail des jours concernés" width="320" height="695" loading="lazy">
+<h3>Repère ce qui te fait du bien</h3>
+<p>Peu à peu, Refeel relie tes humeurs à tes journées : le sport, les amis, le sommeil… Chaque découverte vient de tes propres données.</p>
+</div>
+</div>
+<p class="plus"><a href="/app/">Voir l’app en détail →</a></p>
+</section>
+
+<section class="card prive">
+<img class="ecran" src="/img/ecrans/fr/15-confidentialite-grand.webp" alt="L’écran Confidentialité de Refeel : le journal, les photos et les découvertes restent sur l’iPhone, personne ne lit tes notes" width="320" height="695" loading="lazy">
+<div>
+<p class="surtitre">Confidentialité</p>
+<h2>Ton jardin secret reste privé</h2>
+<p>Ton journal reste sur ton iPhone. Personne ne lit tes notes : ce que tu écris n’appartient qu’à toi. Tes découvertes sont calculées sur ton appareil, sans intelligence artificielle.</p>
+<ul><li>Pas de compte à créer, pas de publicité</li><li>Verrouillage Face ID</li><li>Tu exportes ou tu effaces tout, quand tu veux</li></ul>
+<p><a href="/confidentialite/">Lire la politique de confidentialité</a></p>
+</div>
+</section>
+
+{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+{%- assign articles = site.posts | where: "lang", "fr" -%}
+{%- if articles.size > 0 %}
+<section class="blog-accueil">
+<p class="surtitre">Sur le blog</p>
+<h2 class="titre-section">Pour mieux comprendre tes émotions</h2>
+<div class="grille-articles">
+{%- for a in articles limit: 3 %}
+{%- assign m = a.date | date: "%-m" | minus: 1 %}
+<a class="carte-article" href="{{ a.url }}">
+{% include couverture.html article=a %}
+<div class="carte-article-texte"><p class="date">{{ a.date | date: "%-d" }} {{ mois[m] }} {{ a.date | date: "%Y" }}</p><h3>{{ a.title }}</h3><p>{{ a.description }}</p></div>
+</a>
+{%- endfor %}
+</div>
+<p class="plus"><a href="/blog/">Tous les articles →</a></p>
+</section>
+{%- endif %}
+
+<section class="final">
+<img src="/img/pose-accueil.webp" alt="" width="140" height="154" loading="lazy">
+<h2>Prêt à noter ta première journée ?</h2>
+{% include badge.html %}
+<p class="small muted" style="margin-top:14px">Une question ? Va voir les <a href="/questions/">questions fréquentes</a>.</p>
+</section>
+</div>
