@@ -176,7 +176,7 @@ body.accueil header.top .wrap, .hero .wrap { max-width: 1180px; }
   width: 100%;
 }
 .hero h1 { font-size: clamp(34px, 3.7vw, 54px); line-height: 1.02; letter-spacing: -.025em; margin-bottom: 22px; }
-.accent { color: var(--coral); }
+.accent { color: #D9573C; } /* corail un peu plus soutenu : lisible en grand titre */
 .hero .lead { font-size: 21px; color: var(--text); max-width: 34em; margin-bottom: 26px; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
 .rassure { font-size: 16.5px; color: var(--muted); margin-bottom: 22px; }
@@ -400,6 +400,7 @@ body.large main.wrap { max-width: 1100px; }
 .fleche-c:hover:not(:disabled) { color: var(--coral); }
 .fleche-c:disabled { opacity: .35; cursor: default; }
 .points { display: flex; gap: 8px; }
+.compteur { font-size: 15px; font-weight: 600; color: var(--muted); min-width: 3.2em; text-align: center; }
 .points button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 999px; background: rgba(140, 90, 70, .25); cursor: pointer; transition: width .2s ease; }
 .points button[aria-current="true"] { width: 28px; background: var(--coral); }
 
@@ -417,7 +418,7 @@ body.large main.wrap { max-width: 1100px; }
 .faq details p { padding: 0 22px 20px; margin: 0; }
 
 /* Blog : cartes avec image et résumé */
-.grille-articles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 30px; }
+.grille-articles { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); justify-content: center; gap: 20px; margin-bottom: 30px; }
 .carte-article { display: flex; flex-direction: column; background: rgba(255, 255, 255, .9); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); color: var(--text); text-decoration: none; transition: transform .15s ease; }
 .carte-article:hover { transform: translateY(-3px); }
 .carte-article-texte { padding: 18px 22px 24px; }
@@ -502,3 +503,8 @@ body.large main.wrap { max-width: 1100px; }
   .etape p { font-size: 16px; line-height: 1.4; }
   .grille-etapes { gap: 12px; }
 }
+.introuvable { text-align: center; max-width: 620px; margin: 40px auto; padding: 36px 28px; }
+.introuvable img { display: block; margin: 0 auto 10px; }
+.liens-introuvable { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 22px; }
+.liens-introuvable a { display: inline-block; padding: 10px 18px; border-radius: 999px; background: rgba(255, 255, 255, .8); border: 1px solid var(--line); font-weight: 600; text-decoration: none; }
+.liens-introuvable a:hover { border-color: var(--coral); }
