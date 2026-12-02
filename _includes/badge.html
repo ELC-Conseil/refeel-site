@@ -1,7 +1,7 @@
 {%- assign t = site.data.textes[page.lang] -%}
 <span class="badges">
 <a class="badge-store badge-officiel" href="{{ t.app_store }}" aria-label="{{ t.badge_alt }} {% if page.lang == 'fr' %}(ouvre l’App Store){% else %}(opens the App Store){% endif %}">
-<img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/{% if page.lang == 'fr' %}fr-fr{% else %}en-us{% endif %}" alt="" width="{% if page.lang == 'fr' %}177{% else %}168{% endif %}" height="56">
+<img src="/img/badge-app-store-{{ page.lang | default: "fr" }}.svg" alt="" width="{% if page.lang == 'fr' %}177{% else %}168{% endif %}" height="56">
 </a>
 {%- unless include.sans_android %}
 <span class="bientot-android">{{ t.play_alt | replace: "Google Play", "" }}<strong>Google Play</strong></span>
