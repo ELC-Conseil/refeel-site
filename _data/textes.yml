@@ -17,7 +17,7 @@ fr:
     - { titre: "Aide et contact", lien: "/aide/" }
     - { titre: "Confidentialité", lien: "/confidentialite/" }
     - { titre: "Conditions", lien: "/conditions/" }
-  editeur: "Refeel est une application éditée par EI - Erwan Le Cornec."
+  editeur: "Refeel est une application éditée par Erwan Le Cornec (EI)."
   badge_alt: "Télécharger dans l’App Store"
   badge_haut: "Télécharger dans"
   app_store: "https://apps.apple.com/fr/app/refeel-journal-intime/id6826010352"
@@ -41,7 +41,7 @@ en:
     - { titre: "Help & contact", lien: "/en/support/" }
     - { titre: "Privacy", lien: "/en/privacy/" }
     - { titre: "Terms", lien: "/en/terms/" }
-  editeur: "Refeel is an app published by EI - Erwan Le Cornec."
+  editeur: "Refeel is an app published by Erwan Le Cornec (EI)."
   badge_alt: "Download on the App Store"
   badge_haut: "Download on the"
   app_store: "https://apps.apple.com/us/app/refeel-private-journal/id6826010352"
