@@ -49,28 +49,28 @@ en:
       ecran: 01-log-mood
       alt: "Refeel’s mood entry screen: “How was your day?” with five moods from very hard to very pleasant"
       texte:
-        - "Each day, Refeel asks how your day went. One mood out of five, and it’s logged."
-        - "If you like, add your emotions, what you did, your energy, your sleep, a note or a photo. No judgment, no diagnosis."
+        - "Every day, Refeel asks how your day went. Pick one of five moods and that’s it."
+        - "You can also add your emotions, what you did, your energy, your sleep, a note or a photo. There are no right or wrong answers."
     - titre: "See your month at a glance"
       ecran: 02-calendar
       alt: "Refeel’s calendar for October 2026: an 84-day streak and every day marked with its mood"
       texte:
-        - "Your calendar fills up with little moods, day after day."
-        - "Your statistics show the month, the year, and how your mood varies."
-    - titre: "Spot what seems to do you good"
+        - "Your calendar fills up with your moods, one day at a time."
+        - "The stats show your month, your year and how your mood shifts from day to day."
+    - titre: "Spot what seems to help"
       ecran: 05-discovery-friends
       alt: "A Refeel discovery: of 19 moments with friends, 15 did you good, with the days listed below"
       texte:
-        - "Little by little, Refeel suggests possible links drawn from your days: exercise, friends, sleep, work… Every discovery comes from your own data."
-        - "And you decide whether it rings true."
-    - titre: "Gain perspective"
+        - "Over time, Refeel suggests possible links in your days, such as exercise, friends, sleep or work. Every discovery comes from your own entries."
+        - "Then it’s up to you to say whether it fits."
+    - titre: "Take a step back"
       ecran: 07-perspective
       alt: "A Refeel perspective: “Do all emotions last equally long?” Sadness is among the longest"
       texte:
-        - "Short, kind perspectives to better understand your emotions and look at your days differently."
+        - "Short, gentle cards that help you understand your emotions and look at your days from another angle."
     - titre: "Make it yours"
       ecran: 03-personalize
       alt: "Personalizing Refeel: Social activities with their icons and a button to create your own"
       texte:
-        - "Over 60 icons, your own activities and your own emotions."
-        - "Refeel fits your life, not the other way round."
+        - "Choose from over 60 icons, and add your own activities and emotions."
+        - "Refeel fits around your life, not the other way round."
