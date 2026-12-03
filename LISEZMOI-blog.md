@@ -17,7 +17,8 @@ teinte: bleu
 
    L'image de la carte est la mascotte (`image`) posée sur un fond doux (`teinte` : peche, vert, lavande, bleu ou jaune).
    Poses disponibles dans `img/` : pose-accueil, pose-calme, pose-decouverte, pose-journal, pose-lecture, pose-parametres, pose-reflexion, pose-stats, serenite.
-   Pour une vraie photo à la place, dépose-la dans `img/blog/` et ajoute la ligne `couverture: /img/blog/ma-photo.jpg`.
+   Convention du blog : chaque article a une couverture « mascotte + objet » : la mascotte d'un côté, un objet qui résume l'article de l'autre (galets pour le stress, roue pour les émotions…), sur le fond de sa teinte. Le côté alterne d'un article à l'autre.
+   Format 2100 x 800 px, mascotte et objet regroupés au centre (les cartes du blog recadrent en 16:9). Dépose-la dans `img/blog/` et ajoute la ligne `couverture: /img/blog/mon-article-couverture.webp`.
 
 3. Écris le texte en dessous, en Markdown :
    - `## Intertitre` pour un intertitre

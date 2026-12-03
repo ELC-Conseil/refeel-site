@@ -4,6 +4,7 @@ description: "Ce que tu écris dans Refeel reste sur ton iPhone. Voici pourquoi 
 accroche: "Ce que tu écris reste sur ton iPhone. Pourquoi ça compte pour écrire librement."
 teinte: lavande
 image: /img/serenite.webp
+couverture: /img/blog/journal-intime-couverture.webp
 ---
 
 ## Pour écrire librement, il faut se sentir en confiance
