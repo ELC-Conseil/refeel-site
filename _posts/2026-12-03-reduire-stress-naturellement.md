@@ -5,6 +5,7 @@ description: "Respiration, sommeil, mouvement, pleine conscience : 12 méthodes 
 accroche: "12 méthodes naturelles pour apaiser votre stress et comprendre ce qui le déclenche."
 auteur: "Cécile Cauvin, psychologue"
 image: /img/pose-calme.webp
+couverture: /img/blog/stress-couverture.webp
 teinte: vert
 faq:
   - q: "Comment faire baisser son stress rapidement ?"

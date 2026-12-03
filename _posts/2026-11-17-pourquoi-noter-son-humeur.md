@@ -4,6 +4,7 @@ description: "Trente secondes par jour suffisent pour voir apparaître ce que la
 accroche: "Trente secondes par jour pour voir ce qui te porte, ce qui te pèse et ce qui change."
 teinte: vert
 image: /img/pose-journal.webp
+couverture: /img/blog/humeur-quotidien-couverture.webp
 ---
 
 ## Notre mémoire fait le tri à notre place

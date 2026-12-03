@@ -5,7 +5,7 @@ description: "Votre humeur change rapidement, parfois sans raison ? Découvrez l
 accroche: "Ce qui peut jouer, comment mieux les vivre et quand en parler à un professionnel."
 auteur: "Cécile Cauvin, psychologue"
 image: /img/pose-reflexion.webp
-couverture: /img/blog/sautes-humeur-visages.webp
+couverture: /img/blog/sautes-humeur-couverture.webp
 teinte: peche
 faq:
   - q: "Est-ce normal de changer souvent d’humeur ?"
