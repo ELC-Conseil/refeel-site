@@ -720,7 +720,7 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
 .mot-equipe .signature + .rappel-soin { margin-top: 14px; }
 
 /* Critique Impeccable n° 6 : titre de l'accueil dans la grille, numéros d'aide */
-.hero-grille { grid-template-columns: minmax(0, 1fr) minmax(360px, .8fr); }
+@media (min-width: 901px) { .hero-grille { grid-template-columns: minmax(0, 1fr) minmax(360px, .8fr); } }
 .hero .lead { max-width: 30em; }
 .numeros-aide a { padding: 10px 10px; margin: 0 -4px; }
 @media (min-width: 901px) and (max-width: 1180px) { .b1 { right: 0; } }
@@ -750,3 +750,6 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
   .familles summary h3 { font-size: 19px; }
   .familles .famille-corps { padding: 0 14px 14px; }
 }
+
+/* Accueil sur tablette : le titre passe sous l'en-tête, même quand le menu tient sur deux lignes */
+@media (min-width: 701px) and (max-width: 900px) { .hero { padding-top: 156px; } }
