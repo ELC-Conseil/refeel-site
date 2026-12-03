@@ -28,7 +28,7 @@ Si ces variations sont souvent naturelles, elles peuvent parfois devenir diffici
 
 Avec Refeel, notez votre humeur en quelques secondes et découvrez progressivement ce qui influence vraiment votre bien-être.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 {% include captures.html e1="01-accueil-calendrier-grand" a1="Le calendrier de Refeel : les humeurs du mois d’octobre, une petite humeur par jour" e2="06-stats-mois-grand" a2="Les statistiques du mois dans Refeel : 28 journées notées et la répartition des humeurs" e3="02-saisie-humeur-grand" a3="Saisie de l’humeur dans Refeel : « Comment as-tu vécu ta journée ? », de très difficile à très agréable" %}
@@ -182,7 +182,7 @@ L’objectif n’est pas de prédire ou de contrôler toutes vos émotions, mais
 
 Sommeil, stress, émotions, activités… Refeel vous permet de noter les éléments de votre quotidien en quelques secondes et vous aide progressivement à identifier des tendances personnelles.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 {% include captures.html e1="03-saisie-emotions" a1="Choix des émotions dans Refeel : heureux, calme, fatigué, stressé, triste, anxieux et d’autres" e2="05-saisie-energie-sommeil" a2="Saisie de l’énergie, du niveau de stress et des heures de sommeil dans Refeel" e3="11-decouverte-amis-grand" a3="Une découverte de Refeel : sur 19 moments entre amis, 15 ont fait du bien" %}
@@ -236,7 +236,7 @@ Plutôt que de chercher à supprimer toutes les variations d’humeur, il est pl
 
 Quelques secondes par jour pour noter votre humeur et mieux comprendre votre quotidien.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 {% include captures.html e1="09-humeur-jour-apres-jour" a1="L’humeur jour après jour en octobre dans Refeel, sous forme de courbe et de liste des journées" e2="12-mes-decouvertes" a2="Mes découvertes dans Refeel : ce qui me fait du bien, ce qui me pèse et mes contrastes" e3="13-mes-eclairages" a3="Mes éclairages dans Refeel : de courtes fiches pour prendre du recul sur ses émotions" %}

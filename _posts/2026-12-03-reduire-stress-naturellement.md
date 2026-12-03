@@ -33,7 +33,7 @@ Découvrez 12 méthodes pour apaiser votre stress, mais aussi apprendre à compr
 
 Avec Refeel, suivez votre niveau de stress, vos émotions et vos habitudes au quotidien. Découvrez progressivement ce qui influence votre bien-être et ce qui vous aide à vous sentir mieux.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 {% include captures.html e1="05-saisie-energie-sommeil" a1="Saisie de l’énergie, du niveau de stress et des heures de sommeil dans Refeel" e2="06-stats-mois-grand" a2="Les statistiques du mois dans Refeel : 28 journées notées et la répartition des humeurs" e3="02-saisie-humeur-grand" a3="Saisie de l’humeur dans Refeel : « Comment as-tu vécu ta journée ? », de très difficile à très agréable" %}
@@ -198,10 +198,10 @@ Posez-vous ces trois questions :
 
 Est-ce la marche, une bonne nuit de sommeil, un moment de créativité ou du temps passé avec vos proches ? Avec Refeel, découvrez quelles activités sont associées à vos journées les plus sereines.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
-{% include captures.html e1="01-accueil-calendrier-grand" a1="Le calendrier de Refeel : les humeurs du mois d’octobre, une petite humeur par jour" e2="06-stats-mois-grand" a2="Les statistiques du mois dans Refeel : 28 journées notées et la répartition des humeurs" e3="02-saisie-humeur-grand" a3="Saisie de l’humeur dans Refeel : « Comment as-tu vécu ta journée ? », de très difficile à très agréable" %}
+{% include captures.html e1="21-saisie-categories" a1="Saisie des moments de la journée dans Refeel : amis, famille, sortie, nature, lecture…" e2="10-ma-journee" a2="La synthèse d’une journée dans Refeel : humeur agréable, sommeil, émotions, et les moments qui ont fait du bien" e3="11-decouverte-amis-grand" a3="Découverte de Refeel : « Tes moments entre amis semblent te faire du bien. Tu le ressens aussi ? »" %}
 
 ## Comment mieux gérer son stress en agissant sur ses causes ?
 
@@ -339,10 +339,10 @@ Quelques secondes par jour suffisent pour renseigner votre quotidien dans Refeel
 - Explorez des exercices pour mieux prendre soin de vous.
 - Apprenez à mieux comprendre votre fonctionnement.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
-{% include captures.html e1="01-accueil-calendrier-grand" a1="Le calendrier de Refeel : les humeurs du mois d’octobre, une petite humeur par jour" e2="06-stats-mois-grand" a2="Les statistiques du mois dans Refeel : 28 journées notées et la répartition des humeurs" e3="02-saisie-humeur-grand" a3="Saisie de l’humeur dans Refeel : « Comment as-tu vécu ta journée ? », de très difficile à très agréable" %}
+{% include captures.html e1="08-stats-energie-emotions" a1="Énergie, stress, sommeil et émotions du mois dans les statistiques de Refeel" e2="17-decouverte-stress-premium" a2="Découverte de Refeel : « Tes journées semblent suivre ton stress. Est-ce aussi ton impression ? »" e3="14-fiche-eclairage-grand" a3="Une fiche éclairage de Refeel : « Toutes les émotions durent-elles aussi longtemps ? »" %}
 
 ## Quand faut-il consulter pour son stress ?
 

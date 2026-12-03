@@ -1,1 +1,3 @@
-<p class="bouton-article"><a class="btn" href="{{ include.lien }}">{{ include.texte }}</a></p>
+{%- comment -%} Bouton dans un article. Paramètres : texte, lien (facultatif : sans lien, le bouton mène à la fiche App Store) {%- endcomment -%}
+{%- assign t = site.data.textes[page.lang] | default: site.data.textes.fr -%}
+<p class="bouton-article"><a class="btn" href="{{ include.lien | default: t.app_store }}">{{ include.texte }}</a></p>

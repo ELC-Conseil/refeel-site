@@ -44,7 +44,7 @@ Elle vous permet de partir d’une émotion générale pour identifier plus pré
 
 Refeel vous permet de noter simplement vos émotions pour mieux vous comprendre et prendre soin de vous. Au fil du temps, il vous permet de découvrir ce qui vous fait vraiment du bien.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 [![La roue des émotions Refeel : au centre, six familles (joie, colère, honte, tristesse, peur, dégoût), et autour 68 ressentis pour préciser ce que l’on vit](/img/blog/roue-emotions-refeel.webp){: width="1075" height="1521" loading="lazy" class="roue-apercu"}](/telechargements/roue-des-emotions-refeel.pdf)
@@ -152,7 +152,7 @@ Vous pouvez aussi simplement accueillir votre émotion. Toutes les émotions ne 
 
 Avec Refeel, notez vos émotions, votre humeur, votre sommeil, votre stress et vos activités en quelques secondes par jour. Découvrez progressivement les liens qui se dessinent dans votre quotidien et apprenez à mieux vous connaître.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 ## Les 6 émotions principales et leurs 68 émotions et ressentis : définitions
@@ -365,7 +365,7 @@ Votre humeur change rapidement sans que vous compreniez pourquoi ? Découvrez é
 
 Avec Refeel, prenez quelques secondes par jour pour noter votre humeur, vos émotions et les événements de votre quotidien. Découvrez progressivement ce qui contribue à vos bonnes et à vos moins bonnes journées, et apprenez à mieux vous comprendre.
 
-{% include bouton.html texte="Découvrir Refeel" lien="/" %}
+{% include bouton.html texte="Découvrir Refeel" %}
 </div>
 
 ### Sources et références
