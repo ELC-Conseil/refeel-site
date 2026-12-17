@@ -753,3 +753,10 @@ header.top .wrap, body.accueil header.top .wrap { max-width: 1180px; }
 
 /* Accueil sur tablette : le titre passe sous l'en-tête, même quand le menu tient sur deux lignes */
 @media (min-width: 701px) and (max-width: 900px) { .hero { padding-top: 156px; } }
+
+/* Tableau à 5 colonnes (journal d'humeur) */
+.prose table.tableau-large td:first-child { width: auto; }
+@media (max-width: 700px) {
+  .prose table.tableau-large { font-size: 13.5px; }
+  .prose table.tableau-large td, .prose table.tableau-large th { padding: 8px 6px; }
+}
